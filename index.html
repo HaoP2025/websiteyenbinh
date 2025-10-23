@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tang Lễ Yên Bình - Trọn Vẹn Nghĩa Tình, Đồng Hành Cùng Gia Đình</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            color: #1a202c; /* Màu chữ chính */
+        }
+        .header-bg {
+            background-color: #333; /* Màu đen hoặc xám đậm cho sự trang trọng */
+            border-bottom: 4px solid #b7903f; /* Màu vàng đồng */
+        }
+        .primary-color {
+            color: #b7903f; /* Màu vàng đồng */
+        }
+        .btn-primary {
+            background-color: #b7903f;
+            transition: background-color 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: #8c7233;
+        }
+        .section-title {
+            color: #333;
+        }
+        .card {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header-bg text-white sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4 md:justify-start md:space-x-10">
+                <div class="flex justify-start lg:w-0 lg:flex-1">
+                    <a href="#" class="flex items-center space-x-2">
+                        <!--  - Thay bằng text hoặc icon đơn giản -->
+                        <svg class="h-8 w-8 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <span class="text-xl font-extrabold tracking-tight primary-color">TANG LỄ YÊN BÌNH</span>
+                    </a>
+                </div>
+                <nav class="hidden md:flex space-x-10 text-sm font-medium">
+                    <a href="#gioi-thieu" class="text-white hover:primary-color transition duration-150 ease-in-out">Giới Thiệu</a>
+                    <a href="#gia-tri" class="text-white hover:primary-color transition duration-150 ease-in-out">Giá Trị Cốt Lõi</a>
+                    <a href="#dich-vu" class="text-white hover:primary-color transition duration-150 ease-in-out">Dịch Vụ & Bảng Giá</a>
+                    <a href="#nghia-trang" class="text-white hover:primary-color transition duration-150 ease-in-out">Nghĩa Trang</a>
+                    <a href="#lien-he" class="text-white hover:primary-color transition duration-150 ease-in-out">Liên Hệ</a>
+                </nav>
+                <div class="hidden md:flex items-center justify-end md:flex-1 lg:w-0">
+                    <a href="tel:0785877755" class="ml-8 whitespace-nowrap inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-lg shadow-sm text-sm font-medium text-white btn-primary">
+                        Hotline 24/7: 0785877755
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="gioi-thieu" class="relative bg-gray-900 overflow-hidden">
+        <div class="absolute inset-0">
+            <!-- Placeholder Image for background - Trang trọng, tĩnh lặng -->
+            <img src="https://placehold.co/1920x800/2c3e50/ffffff?text=Kh%C3%B4ng+Gian+Trang+Tr%E1%BB%8Dng" alt="Không gian Tang lễ trang trọng" class="w-full h-full object-cover opacity-50">
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 py-24 sm:py-32 lg:py-48 text-center">
+            <h1 class="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl">
+                <span class="block xl:inline">DỊCH VỤ TANG LỄ YÊN BÌNH</span>
+            </h1>
+            <p class="mt-3 max-w-md mx-auto text-lg text-gray-200 sm:text-xl md:mt-5 md:max-w-3xl font-light">
+                <span class="primary-color font-bold text-2xl">"Trọn Vẹn Nghĩa Tình - Đồng Hành Cùng Gia Đình"</span>
+            </p>
+            <p class="mt-3 max-w-md mx-auto text-base text-gray-300 sm:text-lg md:mt-5 md:max-w-3xl">
+                Phục vụ 24/7 tại Phan Rang - Tháp Chàm, Ninh Thuận
+            </p>
+            <div class="mt-10 sm:flex sm:justify-center">
+                <div class="rounded-lg shadow">
+                    <a href="tel:0785877755" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-white btn-primary md:py-4 md:text-lg md:px-10 hover:shadow-xl">
+                        Gọi Tư Vấn Ngay: 0785 877 755
+                    </a>
+                </div>
+                <div class="mt-3 rounded-lg shadow sm:mt-0 sm:ml-3">
+                    <a href="https://zalo.me/0785877755" target="_blank" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-gray-900 bg-white hover:bg-gray-100 md:py-4 md:text-lg md:px-10">
+                        Nhắn Tin Zalo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Thư Ngỏ & Giới Thiệu -->
+    <section class="py-16 sm:py-24 bg-white" id="thu-ngo">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base primary-color font-semibold tracking-wide uppercase">THƯ NGỎ</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight section-title sm:text-4xl">
+                    Sứ Mệnh Đồng Hành Cùng Gia Đình
+                </p>
+            </div>
+            <div class="mt-10 max-w-3xl mx-auto text-lg text-gray-700 leading-8">
+                <p>Khi mất mát ập đến, gia đình không chỉ đối mặt với nỗi đau thương mà còn phải lo liệu nhiều công việc trong thời gian ngắn và đầy cảm xúc. Trong hoàn cảnh ấy, một lễ tiễn biệt không đơn thuần là thủ tục – đó là hành trình cuối cùng đầy yêu thương và kính trọng dành cho người đã khuất.</p>
+                <p class="mt-4">**Tang Lễ Yên Bình** ra đời từ sự thấu hiểu sâu sắc điều đó. Chúng tôi mong muốn đồng hành cùng gia đình để mỗi lễ tang không chỉ diễn ra trang nghiêm, chỉnh chu, mà còn chứa đựng tình cảm chân thành và giá trị tâm linh thiêng liêng.</p>
+                <p class="mt-4 font-semibold text-gray-900">Với sứ mệnh "Đồng hành cùng gia đình trong giây phút khó khăn", chúng tôi cam kết đem đến dịch vụ Tang Lễ trọn gói theo nghi thức Phật giáo, Công giáo và các phong tục truyền thống khác, với sự tận tâm và chuyên nghiệp cao nhất.</p>
+                <div class="mt-8 text-right">
+                    <p class="font-bold section-title">Trân trọng,</p>
+                    <p class="text-sm">Ban Lãnh Đạo Tang lễ Yên Bình</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Giá Trị Cốt Lõi -->
+    <section class="py-16 sm:py-24 bg-gray-50" id="gia-tri">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base primary-color font-semibold tracking-wide uppercase">GIÁ TRỊ CỐT LÕI</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight section-title sm:text-4xl">
+                    Ba Trụ Cột Nền Tảng Của Dịch Vụ
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <dl class="space-y-10 md:space-y-0 md:grid md:grid-cols-3 md:gap-x-8 md:gap-y-10">
+                    <!-- Giá trị 1: Minh Bạch -->
+                    <div class="relative card bg-white p-6 rounded-xl">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-full bg-gray-900 primary-color text-white">
+                                <!-- Icon Kim Cương -->
+                                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium section-title">MINH BẠCH</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-700">
+                            Cam kết minh bạch về chi phí và quy trình dịch vụ. Báo giá chi tiết, rõ ràng từ đầu, không phát sinh chi phí ngoài thỏa thuận, giúp gia đình hoàn toàn yên tâm.
+                        </dd>
+                    </div>
+
+                    <!-- Giá trị 2: Đúng Giờ -->
+                    <div class="relative card bg-white p-6 rounded-xl">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-full bg-gray-900 primary-color text-white">
+                                <!-- Icon Đồng Hồ -->
+                                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium section-title">ĐÚNG GIỜ</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-700">
+                            Đảm bảo thời gian thực hiện các nghi lễ đúng cam kết, tuân thủ nghiêm ngặt giờ giấc, tôn trọng thời gian của gia đình và khách viếng.
+                        </dd>
+                    </div>
+
+                    <!-- Giá trị 3: Linh Hoạt -->
+                    <div class="relative card bg-white p-6 rounded-xl">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-full bg-gray-900 primary-color text-white">
+                                <!-- Icon Bàn Tay -->
+                                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
+                                </svg>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium section-title">LINH HOẠT</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-700">
+                            Thích ứng với mọi yêu cầu đặc biệt, đáp ứng linh hoạt theo nghi thức tôn giáo, văn hóa và mong muốn riêng của mỗi gia đình.
+                        </dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tại Sao Chọn Tang Lễ Yên Bình -->
+    <section class="py-16 sm:py-24" id="tai-sao-chon">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base primary-color font-semibold tracking-wide uppercase">TẠI SAO CHỌN</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight section-title sm:text-4xl">
+                    Những Cam Kết Vượt Trội
+                </p>
+            </div>
+            <div class="mt-10">
+                <dl class="space-y-10 md:space-y-0 md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-x-8 md:gap-y-10">
+
+                    <!-- Feature 1: Nghĩa Trang Lớn Nhất Tỉnh -->
+                    <div class="relative card bg-white p-6 rounded-xl">
+                        <dt class="flex items-start">
+                            <svg class="flex-shrink-0 h-6 w-6 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                            <p class="ml-3 text-lg leading-6 font-medium section-title">Nghĩa Trang Lớn Nhất Tỉnh</p>
+                        </dt>
+                        <dd class="mt-2 ml-9 text-base text-gray-700">Sở hữu nghĩa trang tư nhân lớn nhất Ninh Thuận, không gian yên tĩnh, trang nghiêm và ổn định lâu dài.</dd>
+                    </div>
+                    <!-- Feature 2: Phục Vụ 24/7 -->
+                    <div class="relative card bg-white p-6 rounded-xl">
+                        <dt class="flex items-start">
+                            <svg class="flex-shrink-0 h-6 w-6 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                            <p class="ml-3 text-lg leading-6 font-medium section-title">Phục Vụ 24/7</p>
+                        </dt>
+                        <dd class="mt-2 ml-9 text-base text-gray-700">Đội ngũ luôn túc trực, sẵn sàng hỗ trợ mọi lúc, cam kết có mặt trong thời gian sớm nhất khi gia đình cần.</dd>
+                    </div>
+                    <!-- Feature 3: Đội Ngũ Chuyên Nghiệp -->
+                    <div class="relative card bg-white p-6 rounded-xl">
+                        <dt class="flex items-start">
+                            <svg class="flex-shrink-0 h-6 w-6 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20v-2c0-.656-.126-1.283-.356-1.857M9 20H4v-2a3 3 0 015-2.236M9 20v-2a3 3 0 00-5.356-1.857m10.916-4.015a4.3 4.3 0 00-4.016 0m.306 1.764a7.994 7.994 0 01-.861 3.208 4.352 4.352 0 00-.776-2.316l-.299-.304a7.48 7.48 0 01-.151-.274L10 9a2 2 0 00-2-2h-.25A5.5 5.5 0 0011 4.5V3a1 1 0 012 0v1.5A5.5 5.5 0 0016.25 7H16a2 2 0 00-2 2l-.15.274a7.482 7.482 0 01-.15.274l-.299.304a4.352 4.352 0 00-.776 2.316a7.994 7.994 0 01-.861-3.208" /></svg>
+                            <p class="ml-3 text-lg leading-6 font-medium section-title">Đội Ngũ Chuyên Nghiệp</p>
+                        </dt>
+                        <dd class="mt-2 ml-9 text-base text-gray-700">Nhiều năm kinh nghiệm, am hiểu nghi lễ truyền thống, phục vụ tận tâm và thấu hiểu nỗi đau gia đình.</dd>
+                    </div>
+                    <!-- Feature 4: Trang Thiết Bị Hiện Đại -->
+                    <div class="relative card bg-white p-6 rounded-xl">
+                        <dt class="flex items-start">
+                            <svg class="flex-shrink-0 h-6 w-6 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" /></svg>
+                            <p class="ml-3 text-lg leading-6 font-medium section-title">Trang Thiết Bị Hiện Đại</p>
+                        </dt>
+                        <dd class="mt-2 ml-9 text-base text-gray-700">Quy trình chuẩn hóa, thiết bị, xe chuyên dụng cao cấp, đảm bảo vệ sinh và an toàn tuyệt đối.</dd>
+                    </div>
+                    <!-- Feature 5: Chi Phí Minh Bạch -->
+                    <div class="relative card bg-white p-6 rounded-xl">
+                        <dt class="flex items-start">
+                            <svg class="flex-shrink-0 h-6 w-6 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13M18.66 18.66a2 2 0 100-3.32 2 2 0 000 3.32zM5.34 5.34a2 2 0 100 3.32 2 2 0 000-3.32zM12 18V6" /></svg>
+                            <p class="ml-3 text-lg leading-6 font-medium section-title">Chi Phí Minh Bạch</p>
+                        </dt>
+                        <dd class="mt-2 ml-9 text-base text-gray-700">Báo giá chi tiết từ đầu, cam kết không phát sinh. Nhiều gói dịch vụ phù hợp mọi điều kiện kinh tế.</dd>
+                    </div>
+                    <!-- Feature 6: Đồng Hành Tận Tâm -->
+                    <div class="relative card bg-white p-6 rounded-xl">
+                        <dt class="flex items-start">
+                            <svg class="flex-shrink-0 h-6 w-6 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg>
+                            <p class="ml-3 text-lg leading-6 font-medium section-title">Đồng Hành Tận Tâm</p>
+                        </dt>
+                        <dd class="mt-2 ml-9 text-base text-gray-700">Thấu hiểu nỗi đau, sẵn sàng lắng nghe, hỗ trợ tâm lý và đồng hành cùng gia đình từ đầu đến cuối lễ tang.</dd>
+                    </div>
+
+                </dl>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bảng Giá Dịch Vụ An Táng (Simplified Example) -->
+    <section class="py-16 sm:py-24 bg-gray-900" id="dich-vu">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center text-white">
+                <h2 class="text-base primary-color font-semibold tracking-wide uppercase">DỊCH VỤ & BẢNG GIÁ</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight sm:text-4xl text-white">
+                    8 Gói Dịch Vụ An Táng Trọn Gói
+                </p>
+                <p class="mt-4 text-lg text-gray-300">Từ cơ bản đến cao cấp, cam kết giá minh bạch, không phát sinh chi phí.</p>
+            </div>
+
+            <div class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+                <!-- Gói 1: Phúc Bảo (Cơ bản) -->
+                <div class="flex flex-col p-6 bg-white rounded-xl shadow-2xl card border-t-4 border-gray-400">
+                    <h3 class="text-xl font-semibold leading-8 section-title">Gói Phúc Bảo</h3>
+                    <p class="mt-4 text-2xl font-bold primary-color">39 Triệu VNĐ</p>
+                    <p class="mt-4 text-sm text-gray-600">Phù hợp với điều kiện cơ bản, đảm bảo sự trang nghiêm.</p>
+                    <ul role="list" class="mt-6 space-y-3 text-sm text-gray-700 flex-1">
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Quan tài MDF (quai) chất lượng</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Trang trí Linh đường tiêu chuẩn</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Đội khiên quan 8 người</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Nhạc trống truyền thống</span></li>
+                    </ul>
+                    <a href="tel:0785877755" class="mt-8 block w-full py-2 px-3 border border-transparent rounded-lg text-center text-sm font-semibold text-white btn-primary">
+                        Tư Vấn Gói Này
+                    </a>
+                </div>
+
+                <!-- Gói 2: Ngọc Ân (Phổ thông) -->
+                <div class="flex flex-col p-6 bg-white rounded-xl shadow-2xl card border-t-4 border-primary-color">
+                    <h3 class="text-xl font-semibold leading-8 section-title">Gói Ngọc Ân <span class="text-xs ml-2 primary-color">(Phổ biến)</span></h3>
+                    <p class="mt-4 text-2xl font-bold primary-color">55 Triệu VNĐ</p>
+                    <p class="mt-4 text-sm text-gray-600">Dịch vụ chất lượng với trang trí cao cấp hơn.</p>
+                    <ul role="list" class="mt-6 space-y-3 text-sm text-gray-700 flex-1">
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Quan tài MDF cao cấp/giả gỗ</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Trang trí Linh đường mẫu cao cấp</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Đội khiên quan 8 người</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Nhạc trống chuyên nghiệp</span></li>
+                    </ul>
+                    <a href="tel:0785877755" class="mt-8 block w-full py-2 px-3 border border-transparent rounded-lg text-center text-sm font-semibold text-white btn-primary">
+                        Tư Vấn Gói Này
+                    </a>
+                </div>
+
+                <!-- Gói 3: Ngọc Hoa (Cao cấp) -->
+                <div class="flex flex-col p-6 bg-white rounded-xl shadow-2xl card border-t-4 border-gray-400">
+                    <h3 class="text-xl font-semibold leading-8 section-title">Gói Ngọc Hoa</h3>
+                    <p class="mt-4 text-2xl font-bold primary-color">110 Triệu VNĐ</p>
+                    <p class="mt-4 text-sm text-gray-600">Dịch vụ đặc biệt, nghi thức trang trọng nhất.</p>
+                    <ul role="list" class="mt-6 space-y-3 text-sm text-gray-700 flex-1">
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Quan tài gỗ Hương thơm tự nhiên</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Trang trí Linh đường mẫu đặc biệt</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Đội khiên quan 16 người</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Đội kèn tây + trống chuyên nghiệp</span></li>
+                    </ul>
+                    <a href="tel:0785877755" class="mt-8 block w-full py-2 px-3 border border-transparent rounded-lg text-center text-sm font-semibold text-white btn-primary">
+                        Tư Vấn Gói Này
+                    </a>
+                </div>
+
+                <!-- Gói 4: Phúc An (Đặc biệt) -->
+                <div class="flex flex-col p-6 bg-white rounded-xl shadow-2xl card border-t-4 border-primary-color">
+                    <h3 class="text-xl font-semibold leading-8 section-title">Gói Phúc An <span class="text-xs ml-2 primary-color">(Quý hiếm)</span></h3>
+                    <p class="mt-4 text-2xl font-bold primary-color">115 Triệu VNĐ</p>
+                    <p class="mt-4 text-sm text-gray-600">Đầy đủ và cao cấp nhất, thể hiện lòng thành kính tối đa.</p>
+                    <ul role="list" class="mt-6 space-y-3 text-sm text-gray-700 flex-1">
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Quan tài gỗ Gõ đỏ quý hiếm</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Trang trí Linh đường mẫu đặc biệt</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Đội khiên quan 16 người, liệm đông đảo nhất</span></li>
+                        <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Kèn tây + trống cao cấp</span></li>
+                    </ul>
+                    <a href="tel:0785877755" class="mt-8 block w-full py-2 px-3 border border-transparent rounded-lg text-center text-sm font-semibold text-white btn-primary">
+                        Tư Vấn Gói Này
+                    </a>
+                </div>
+            </div>
+            <div class="mt-10 text-center">
+                <p class="text-white text-lg font-bold">Cam kết giá minh bạch - Không phát sinh thêm chi phí.</p>
+                <a href="tel:0785877755" class="mt-4 inline-flex items-center justify-center px-6 py-2 border border-white text-base font-medium rounded-lg text-white hover:bg-white hover:text-gray-900 transition duration-150 ease-in-out">
+                    Gọi Tư Vấn Chi Tiết Các Gói Khác (Hỏa táng, Cải táng...)
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Hệ Thống Nghĩa Trang Tư Nhân -->
+    <section class="py-16 sm:py-24 bg-white" id="nghia-trang">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base primary-color font-semibold tracking-wide uppercase">HỆ THỐNG NGHĨA TRANG TƯ NHÂN</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight section-title sm:text-4xl">
+                    Nghĩa Trang Yên Bình - Nơi An Nghỉ Vĩnh Hằng
+                </p>
+            </div>
+
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <img src="https://placehold.co/800x600/b7903f/ffffff?text=Ngh%C4%A9a+Trang+Y%C3%AAn+B%C3%ACnh+Trang+Nghi%C3%AAm" alt="Toàn cảnh nghĩa trang Yên Bình" class="rounded-xl shadow-xl w-full h-auto">
+                    <p class="mt-4 text-sm text-gray-500 text-center">Toàn cảnh nghĩa trang trong ánh hoàng hôn (Hình ảnh minh họa)</p>
+                </div>
+                <div class="space-y-6">
+                    <p class="text-lg text-gray-700">Nghĩa trang tư nhân lớn nhất tỉnh Ninh Thuận với không gian yên tĩnh, trang nghiêm, được quy hoạch khoa học và ổn định lâu dài.</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <svg class="flex-shrink-0 h-6 w-6 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                            <span class="ml-3 text-gray-700">**Diện Tích Lớn Nhất:** Quy hoạch khoa học, đường nội bộ thoáng đãng, thuận tiện thăm viếng.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="flex-shrink-0 h-6 w-6 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                            <span class="ml-3 text-gray-700">**Cảnh Quan Tự Nhiên:** Không gian xanh mát, yên tĩnh, tạo cảm giác thanh thản, trang nghiêm.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="flex-shrink-0 h-6 w-6 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                            <span class="ml-3 text-gray-700">**An Ninh 24/7:** Bảo vệ an toàn tuyệt đối, gia đình hoàn toàn yên tâm.</span>
+                        </li>
+                    </ul>
+                    <a href="tel:0785877755" class="inline-flex mt-6 items-center px-6 py-3 border border-transparent text-base font-medium rounded-lg text-white btn-primary shadow-lg">
+                        Tìm Hiểu Chi Tiết Đất Nghĩa Trang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Liên Hệ & Cam Kết -->
+    <section class="py-16 sm:py-24 bg-gray-50" id="lien-he">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base primary-color font-semibold tracking-wide uppercase">THÔNG TIN LIÊN HỆ</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight section-title sm:text-4xl">
+                    Sẵn Sàng Phục Vụ 24/7
+                </p>
+            </div>
+
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <!-- Hotline -->
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <svg class="mx-auto h-10 w-10 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>
+                    <h3 class="mt-4 text-xl font-medium section-title">Hotline 24/7</h3>
+                    <p class="mt-2 text-2xl font-bold primary-color">0785 877 755</p>
+                    <a href="tel:0785877755" class="text-sm text-blue-600 hover:underline">Gọi Ngay</a>
+                </div>
+                <!-- Email -->
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <svg class="mx-auto h-10 w-10 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                    <h3 class="mt-4 text-xl font-medium section-title">Email</h3>
+                    <p class="mt-2 text-lg text-gray-700">tangleyenbinh@gmail.com</p>
+                    <a href="mailto:tangleyenbinh@gmail.com" class="text-sm text-blue-600 hover:underline">Gửi Email</a>
+                </div>
+                <!-- Địa chỉ -->
+                <div class="p-6 bg-white rounded-xl shadow-md">
+                    <svg class="mx-auto h-10 w-10 primary-color" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                    <h3 class="mt-4 text-xl font-medium section-title">Văn phòng chính</h3>
+                    <p class="mt-2 text-sm text-gray-700">31B Trần Phú, P. Phủ Hà, TP. Phan Rang-Tháp Chàm</p>
+                    <a href="https://maps.app.goo.gl/tWpS8SjXbT7R2wP58" target="_blank" class="text-sm text-blue-600 hover:underline">Xem trên Google Maps</a>
+                </div>
+            </div>
+
+            <!-- Cam kết dịch vụ -->
+            <div class="mt-16 bg-white p-8 rounded-xl shadow-2xl border-t-4 border-gray-900">
+                <h3 class="text-2xl font-extrabold section-title text-center">CAM KẾT DỊCH VỤ</h3>
+                <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <p class="font-bold text-lg primary-color">CAM KẾT CHẤT LƯỢNG</p>
+                        <ul class="mt-2 space-y-2 text-gray-700 text-sm">
+                            <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Phục vụ tận tâm, thấu hiểu nỗi đau gia đình.</span></li>
+                            <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Nghi lễ trang nghiêm, chỉn chu từng chi tiết.</span></li>
+                            <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Đội ngũ chuyên nghiệp, kinh nghiệm lâu năm.</span></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="font-bold text-lg primary-color">CAM KẾT MINH BẠCH</p>
+                        <ul class="mt-2 space-y-2 text-gray-700 text-sm">
+                            <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Báo giá chi tiết, rõ ràng từ đầu.</span></li>
+                            <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Không phát sinh chi phí ngoài hợp đồng.</span></li>
+                            <li class="flex items-start"><svg class="flex-shrink-0 h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 14.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" /></svg><span class="ml-3">Chịu trách nhiệm hoàn toàn về chất lượng dịch vụ.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="flex justify-center md:order-2">
+                    <p class="text-sm text-gray-400">© 2024 Tang Lễ Yên Bình - Trọn Vẹn Nghĩa Tình. All rights reserved.</p>
+                </div>
+                <div class="mt-4 md:mt-0 md:order-1 flex justify-center space-x-6">
+                    <a href="tel:0785877755" class="text-gray-400 hover:text-white transition duration-150 ease-in-out text-sm">Hotline: 0785 877 755</a>
+                    <a href="https://zalo.me/0785877755" target="_blank" class="text-gray-400 hover:text-white transition duration-150 ease-in-out text-sm">Chat Zalo</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
